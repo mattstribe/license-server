@@ -1,0 +1,17 @@
+{
+    "licenses": [
+      {
+        "key": "ABC123",
+        "client": "Red Rock Hockey",
+        "active": true,
+        "expiry": null
+      },
+      {
+        "key": "NBHL2025",
+        "client": "NBHL",
+        "active": true,
+        "expiry": "2025-12-31"
+      }
+    ]
+  }
+  
